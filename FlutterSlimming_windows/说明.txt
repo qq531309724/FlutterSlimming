@@ -1,0 +1,16 @@
+使用前请提前安装好cwebp
+flutter项目pub.yaml 文件添加 flutter_assets_cleaner: ^0.0.9
+使用方法如下：
+powershell -ExecutionPolicy ByPass -File FlutterSlimming_Windows.ps1   -ProjectPath "替换成项目目录" -OutputDir "替换成日志输出目录"
+-ConfigPath "替换成config.json地址"   -ThresholdKB 40
+-OutputDir "替换成日志输出目录"
+-ImageDir "替换成图片资源文件夹相对路径" （例如:assert/images）
+都可以直接在脚本文件直接修改
+
+添加需要构建的平台请在config.json 修改如下：
+{
+"platforms": ["apk","windows","ipa","macos",],
+...
+}
+
+参考：C:\Users\86176\Desktop\FlutterSlimming>powershell -ExecutionPolicy ByPass -File FlutterSlimming_Windows.ps1   -ProjectPath "E:\Flutter_project\sns_91cg" -ConfigPath "C:\Users\86176\Desktop\FlutterSlimming\config.json"   -ThresholdKB 40

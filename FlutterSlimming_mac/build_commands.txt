@@ -1,0 +1,4 @@
+﻿flutter build apk --release --obfuscate --split-debug-info=./debug-info --tree-shake-icons
+flutter build windows --release
+flutter build macos --release
+flutter build ios --release --obfuscate --split-debug-info=./debug-info --tree-shake-icons

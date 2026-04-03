@@ -1,0 +1,6 @@
+{
+"platforms": ["apk"],
+"macos_host_required": ["ipa"],
+"windows_installer_required": ["windows"],
+"macos_installer_required": ["ipa"]
+}
